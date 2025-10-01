@@ -16,10 +16,24 @@ Here are some ideas to get you started:
 -->
 
 <details>
-  <summary>여기를 클릭하세요</summary>
+  <summary>한국어 CLick To Open/Close</summary>
 
-  펼쳐진 내용입니다.  
-  여러 줄도 가능합니다.  
-  **마크다운 문법도 사용 가능해요!**
+  **"하얀설표"**라는 닉네임을 사용합니다.
+  우연한 계기로 python을 독학하여 사용하고 있습니다.
+  python을 주로 사용하지만, 체계적으로 배운 적은 없습니다.
+
+  만든 코드들 중에 공개 가능한 것을을 github에 업로드하고 있습니다.
+  영어는 기초적인 수준만 가능해 대부분 번역기에 의존합니다.
 </details>
 
+
+<details open>
+  <summary>English CLick To Open/Close</summary>
+
+  I use the nickname **"WhiteSeolpyo"**
+  By chance, I started learning Python on my own and have been using it ever since.
+  Although I mainly use Python, I’ve never studied it in a structured way.
+
+  Among the code I've written, I upload anything that can be publicly shared to GitHub.
+  My English is at a basic level, so I mostly rely on translation tools.
+</details>
