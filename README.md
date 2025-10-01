@@ -22,6 +22,8 @@ Here are some ideas to get you started:
 
 <details>
   <summary>한국어 클릭해서 펼치기/접기</summary>
+
+  <br>
   
   <strong>"하얀설표"</strong>라는 닉네임을 사용합니다.
   
@@ -31,14 +33,14 @@ Here are some ideas to get you started:
   
   python을 주로 사용하지만, 체계적으로 배운 적이 없어 코드를 이상하게 작성하는 경우가 많습니다.
 
-  만든 코드들 중에 공개 가능한 것을을 github에 업로드하고 있습니다.
-  
   영어는 기초적인 수준만 가능해 대부분 번역기에 의존합니다.
 </details>
 
 
 <details open>
   <summary>English CLick To Open/Close</summary>
+
+  <br>
 
   I use the nickname **"white-seolpyo"**
   
@@ -47,9 +49,7 @@ Here are some ideas to get you started:
   <br>
   
   Although I mainly use Python, I haven't learned it in a structured way, so I often end up writing messy or unconventional code.
-
-  Among the code I've written, I upload anything that can be publicly shared to GitHub.
-  
+ 
   My English is at a basic level, so I mostly rely on translation tools.
 </details>
 
