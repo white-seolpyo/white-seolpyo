@@ -40,7 +40,7 @@ Here are some ideas to get you started:
 <details open>
   <summary>English CLick To Open/Close</summary>
 
-  I use the nickname **"WhiteSeolpyo"**
+  I use the nickname **"white-seolpyo"**
   
   By chance, I started learning Python on my own and have been using it ever since.
 
