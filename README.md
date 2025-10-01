@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<details>
+  <summary>여기를 클릭하세요</summary>
+
+  펼쳐진 내용입니다.  
+  여러 줄도 가능합니다.  
+  **마크다운 문법도 사용 가능해요!**
+</details>
+
